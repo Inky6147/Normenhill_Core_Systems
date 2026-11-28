@@ -9,8 +9,9 @@ A showcase of core **GameMaker Language (GML)** architecture and gameplay script
 
 ## 📂 Included Scripts
 * **`[scr_player_control.gml]`** — Player state machine, collision handling, and platforming physics.
-* **`[имя_файла_2.gml]`** — RPG stat progression, experience calculation, and inventory management.
-* **`[имя_файла_3.gml]`** — JSON-based save/load serialization system.
+* **`[scr_saveprocess.gml], [scr_load.gml]`** — Saving and Loading system.
+* **`[scr_skill.gml]`** — Special skills mechanics in battles.
+* **`[scr_enemydefeat.gml]`** — Enemy defeating and RPG progressing system.
 
 ## 🛠 Tech Stack
 * **Engine:** GameMaker Studio
