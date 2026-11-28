@@ -8,7 +8,7 @@ A showcase of core **GameMaker Language (GML)** architecture and gameplay script
 📊 **Stats:** 842+ organic downloads across 4 indie platforms over a 2-year development cycle.
 
 ## 📂 Included Scripts
-* **`[имя_файла_1.gml]`** — Player state machine, collision handling, and platforming physics.
+* **`[scr_player_control.gml]`** — Player state machine, collision handling, and platforming physics.
 * **`[имя_файла_2.gml]`** — RPG stat progression, experience calculation, and inventory management.
 * **`[имя_файла_3.gml]`** — JSON-based save/load serialization system.
 
